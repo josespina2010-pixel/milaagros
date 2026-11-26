@@ -1,0 +1,10 @@
+{
+  "name": "CineRadar AI",
+  "description": "Sistema web dinámico sobre cines, salas culturales y funciones cinematográficas con catálogo administrable, mapa OpenStreetMap exportable a Google Maps, cartelera externa, calculadora cultural y asistente inteligente con Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
